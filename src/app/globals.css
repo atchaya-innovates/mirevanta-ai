@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAFAFC;
+    color: #1E293B;
+  }
+
+  body {
+    background-color: #FAFAFC;
+    color: #1E293B;
+    font-family: "Inter", system-ui, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Manrope", "Inter", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #8B5CF6;
+    outline-offset: 2px;
+  }
+}
+
+.bg-pastel-mesh {
+  background-color: #FAFAFC;
+  background-image:
+    radial-gradient(at 12% 14%, rgba(237, 233, 254, 0.85) 0px, transparent 52%),
+    radial-gradient(at 88% 10%, rgba(224, 242, 254, 0.78) 0px, transparent 48%),
+    radial-gradient(at 78% 82%, rgba(220, 252, 231, 0.55) 0px, transparent 50%),
+    radial-gradient(at 15% 85%, rgba(255, 237, 213, 0.52) 0px, transparent 48%);
+}
+
+.glass-surface {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
