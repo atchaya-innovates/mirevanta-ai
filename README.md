@@ -23,6 +23,5 @@ Mirevanta AI is a web-based Lost & Found platform built with **Next.js**, **Supa
 
 ### Dashboard Overview
 ![Dashboard Overview](dashboard%20pg2.png)
-
 ### Suggested Matches
-![Suggested Matches](AI%20MATCHES%20pg3.png)
+![Suggested Matches](AI-MATCHES%20pg3.png)
